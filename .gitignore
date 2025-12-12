@@ -1,0 +1,404 @@
+# ========================================
+# 🔐 SECURITY & CREDENTIALS
+# ========================================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# Credential files
+credentials.json
+secrets.json
+config/credentials.js
+config/secrets.js
+*.pem
+*.key
+*.cert
+
+# ========================================
+# 🌍 GLOBAL OS FILES
+# ========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# ========================================
+# 🧠 IDEs & EDITORS
+# ========================================
+
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+*.code-workspace
+
+# JetBrains (IntelliJ, PyCharm, PhpStorm, WebStorm)
+.idea/
+*.iml
+out/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ========================================
+# 🐍 PYTHON
+# ========================================
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+ENV/
+.venv/
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+.ipynb_checkpoints
+.pytest_cache/
+coverage.xml
+htmlcov/
+.mypy_cache/
+.pyre/
+
+# ========================================
+# 🐘 PHP / LARAVEL / COMPOSER
+# ========================================
+vendor/
+composer.lock
+.env
+.env.*
+Homestead.yaml
+Homestead.json
+npm-debug.log
+yarn-error.log
+.phpunit.result.cache
+storage/*.key
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*
+public/storage
+/public/hot
+/public/storage
+node_modules/
+
+# ========================================
+# 🟩 NODE / JAVASCRIPT / TYPESCRIPT
+# ========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+.cache/
+.next/
+.nuxt/
+.svelte-kit/
+out/
+coverage/
+.babelrc
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ========================================
+# ⚛️ REACT / VUE / ANGULAR
+# ========================================
+# React
+*.log
+.env*
+*.cache
+*.env.local
+coverage/
+public/static/
+build/
+
+# Vue
+*.log
+node_modules/
+dist/
+*.local
+
+# Angular
+dist/
+tmp/
+appengine-generated/
+.angular/
+.angular/cache/
+
+# ========================================
+# 🐘 JAVA / SPRING / MAVEN / GRADLE
+# ========================================
+target/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.mvn/
+.gradle/
+build/
+!gradle-wrapper.jar
+
+# ========================================
+# 🧩 C / C++ / C#
+# ========================================
+*.obj
+*.exe
+*.pdb
+*.dll
+*.lib
+*.so
+*.o
+*.a
+*.out
+*.i
+*.s
+*.swp
+*.tmp
+*.dbmdl
+*.dbproj.schemaview
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.VC.db
+
+# ========================================
+# 🐹 GO
+# ========================================
+bin/
+vendor/
+*.exe
+*.test
+*.out
+*.log
+*.coverprofile
+
+# ========================================
+# 🐘 RUBY / RAILS
+# ========================================
+*.gem
+log/
+tmp/
+vendor/bundle/
+.bundle/
+db/*.sqlite3
+config/master.key
+config/credentials.yml.enc
+.byebug_history
+coverage/
+node_modules/
+yarn-error.log
+
+# ========================================
+# 🐘 DOTNET / ASP.NET
+# ========================================
+*.suo
+*.user
+*.userprefs
+*.csproj.user
+*.rsuser
+bin/
+obj/
+*.dll
+*.pdb
+*.cache
+*.log
+*.vspscc
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ========================================
+# 🐳 DOCKER
+# ========================================
+*.pid
+*.seed
+*.pid.lock
+.env
+docker-compose.override.yml
+.docker/
+.dockerignore
+Dockerfile.*
+!Dockerfile
+
+# ========================================
+# 🧱 DATABASES
+# ========================================
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.bak
+*.dump
+
+# ========================================
+# ☁️ DEPLOYMENT & CI/CD
+# ========================================
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+*.jks
+firebase-debug.log
+firebase.json
+.now/
+.vercel/
+.netlify/
+.heroku/
+
+# ========================================
+# 📱 MOBILE (Android / iOS / Flutter / React Native)
+# ========================================
+
+# Android
+.gradle/
+local.properties
+*.iml
+*.apk
+*.aab
+*.dex
+*.class
+*.keystore
+app/build/
+
+# iOS
+Pods/
+DerivedData/
+*.xcuserdata
+*.xccheckout
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+*.xcworkspace/
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Flutter
+.dart_tool/
+.buildlog/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+generated_plugin_registrant.dart
+
+# React Native
+.expo/
+*.expo/
+.expo-shared/
+
+# ========================================
+# 🧪 TESTING
+# ========================================
+coverage/
+test-output/
+*.cover
+*.lcov
+.nyc_output/
+.jest/
+
+# ========================================
+# 📄 LOGS & TEMP
+# ========================================
+*.log
+*.tmp
+*.temp
+*.swp
+*.bak
+*.orig
+*.old
+*.pid
+*.seed
+*.pid.lock
+
+# ========================================
+# 🧩 MISC
+# ========================================
+!.gitignore
+!.gitattributes
+*.lock
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.iso
+*.dmg
+*.bin
+*.csv
+*.dat
+*.sav
+*.rdata
+*.bak
+*.log
+*.tmp
+*.cache
+*.swp
+*.swo
+*.swn

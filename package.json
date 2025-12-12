@@ -1,0 +1,29 @@
+{
+  "name": "api-testing-tool",
+  "version": "2.0.0",
+  "description": "API Testing Tool with CORS Bypass - Like Postman but in Browser",
+  "main": "api-testing/proxy-server.js",
+  "scripts": {
+    "start": "node api-testing/proxy-server.js",
+    "proxy": "node api-testing/proxy-server.js",
+    "test": "echo 'No tests yet'"
+  },
+  "keywords": [
+    "api",
+    "testing",
+    "postman",
+    "cors",
+    "proxy",
+    "laravel",
+    "http",
+    "rest"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "mysql2": "^3.15.2"
+  }
+}
